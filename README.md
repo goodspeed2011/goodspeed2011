@@ -1,6 +1,6 @@
 # Hi, I'm Rayward
 
-Engineering lead by day. On my own time I build and ship products with Claude Code and Codex as my team.
+Engineering lead by day. I make AI agents do real production work: video, post, 3D.
 
 ## What I've made
 
